@@ -1,0 +1,22 @@
+.site-credit {
+    background: #102f46;
+    color: #d7e5e5;
+    text-align: center;
+    padding: 25px 15px;
+    margin-top: 40px;
+    border-top: 3px solid #e6b75b;
+}
+
+.site-credit strong {
+    color: #e6b75b;
+    font-size: 18px;
+}
+
+.site-credit p {
+    margin: 5px 0;
+}
+
+.site-credit span {
+    font-size: 12px;
+    opacity: 0.8;
+}
